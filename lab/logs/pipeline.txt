@@ -756,3 +756,4 @@ R2 32f control+b1: 32-frame clips, batch 1, 1000 samples per epoch, 20 epochs, l
 R2 32f control+b1 at epoch 2  11/29/2026 12:42:20
 R2 32f control+b1 at epoch 4  11/29/2026 14:45:11
 R2 32f control+b1 at epoch 6  11/29/2026 16:48:11
+R2 32f control+b1 at epoch 8  11/29/2026 18:51:09
