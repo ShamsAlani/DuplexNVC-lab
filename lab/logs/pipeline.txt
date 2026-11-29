@@ -755,3 +755,4 @@ upload r2_control,r2_b1,r2_control_s2: done: https://github.com/ShamsAlani/Duple
 R2 32f control+b1: 32-frame clips, batch 1, 1000 samples per epoch, 20 epochs, lr 5e-6 (epochs 1-10) then 1e-6 (11-20)  11/29/2026 10:40:24
 R2 32f control+b1 at epoch 2  11/29/2026 12:42:20
 R2 32f control+b1 at epoch 4  11/29/2026 14:45:11
+R2 32f control+b1 at epoch 6  11/29/2026 16:48:11
