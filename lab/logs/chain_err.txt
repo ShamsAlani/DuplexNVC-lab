@@ -14,3 +14,5 @@ r2_control e14  PSNR-Y 36.01 dB (-2.30 vs released), 343 kbps (+177 %), growth 2
 r2_b1 e14       PSNR-Y 36.10 dB (-2.21 vs released), 100 kbps (-19 %), growth 0.64 (released 0.64), max|mem| 1.0  stable
 r2_control e16  PSNR-Y 36.02 dB (-2.29 vs released), 344 kbps (+179 %), growth 2.53 (released 0.64), max|mem| 7.1  UNSTABLE
 r2_b1 e16       PSNR-Y 36.11 dB (-2.21 vs released), 99 kbps (-20 %), growth 0.63 (released 0.64), max|mem| 1.0  stable
+r2_control e18  PSNR-Y 36.01 dB (-2.31 vs released), 345 kbps (+180 %), growth 2.54 (released 0.64), max|mem| 6.9  UNSTABLE
+r2_b1 e18       PSNR-Y 35.98 dB (-2.34 vs released), 96 kbps (-22 %), growth 0.62 (released 0.64), max|mem| 1.0  stable
