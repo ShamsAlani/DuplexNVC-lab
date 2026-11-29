@@ -744,3 +744,4 @@ R2 16f control_s2: 16-frame clips, batch 1, 1000 samples per epoch, 20 epochs, l
 R2 16f control_s2 at epoch 2  11/29/2026 05:56:26
 R2 16f control_s2 at epoch 4  11/29/2026 06:27:28
 R2 16f control_s2 at epoch 6  11/29/2026 06:58:32
+R2 16f control_s2 at epoch 8  11/29/2026 07:29:22
