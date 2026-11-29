@@ -740,3 +740,5 @@ R2 16f control+b1 at epoch 14  11/29/2026 02:21:51
 R2 16f control+b1 at epoch 16  11/29/2026 03:22:51
 R2 16f control+b1 at epoch 18  11/29/2026 04:24:20
 R2 16f control+b1 at epoch 20  11/29/2026 05:25:23
+R2 16f control_s2: 16-frame clips, batch 1, 1000 samples per epoch, 20 epochs, lr 5e-6 (epochs 1-10) then 1e-6 (11-20)  11/29/2026 05:26:09
+R2 16f control_s2 at epoch 2  11/29/2026 05:56:26
