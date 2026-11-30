@@ -1762,3 +1762,255 @@ At C:\Users\deskESB036-4\Downloads\lab3_recipe2.ps1:56 char:16
 2026-11-30 17:56:10,048 P12480 I: Epoch 13: [900/1000 (90%)] time: 133.4s,	loss: 0.166 (0.090/0.238) |	bpp_y: 0.122 (0.084/0.155) |	bpp_z: 0.00393 (0.00180/0.00542) |	mse: 0.00118 (0.00297/0.00032) |	psnr: 31.8 (26.2/36.0) |	lr: 0.000001
 2026-11-30 17:58:19,760 P12480 I: Epoch 13: [1000/1000 (100%)] time: 129.7s,	loss: 0.148 (0.090/0.242) |	bpp_y: 0.112 (0.084/0.152) |	bpp_z: 0.00347 (0.00195/0.00525) |	mse: 0.00121 (0.00230/0.00031) |	psnr: 30.9 (26.6/35.8) |	lr: 0.000001
 2026-11-30 17:58:20,019 P12480 I: checkpoint at epoch 13 saved in 0.3s
+2026-11-30 18:45:23,148 P11512 I: Running with config: {'log_dir': 'logs', 'torch': None, 'cuda': {'cudnn_benchmark': True}, 'model': {'i_frame': {'type': 'DMCI-6.0', 'N': 256, 'z_channel': 128, 'yuv420': True, 'ckpt_path': 'pretrained/DMCI-6.0.pth.tar'}, 'p_frame': {'type': 'DMC-6.1sb', 'yuv420': True, 'activation': 'LeakyReLU', 'input_offset': -0.5, 'feature_channels': 128, 'spatial_prior_channels': 256, 'memory_activation': 'hard_tanh', 'zero_init_residual': True, 'chunk_mode': 'gated', 'ffn_gate_activation': 'ReLU1', 'chain_feature_adaptors': True, 'ckpt_path': 'pretrained/mlvc-psnr-v1.ckpt', 'gate_activation': 'hard_sigmoid'}, 'auxiliary': {'path': 'pretrained/', 'config': {'deqa_score': {'ckpt_name': 'DeQA-Score-Mix3'}}}, 'ckpt_path': None}, 'train': {'flat_parameters': False, 'use_backprop_checkpoints': True, 'n_epoch': 16, 'ckpt_per_epoch': 1, 'restart': True, 'dataset': {'path': 'data/OpenVidHD/sub64/description.json', 'patch_size': [256, 256], 'desired_length': 1000, 'target_resolution': 360, 'resampling_method': 'bilinear/0.15 box/0.15 bicubic/0.35 lanczos/0.35', 'max_frame_distance': 1, 'random_flip': True, 'n_workers': 4, 'n_frames': 24, 'batch_size': 1, 'brightness_aug': {'enabled': False, 'alpha_min': 1.0, 'alpha_max': 1.0, 'beta_min': 0.0, 'beta_max': 0.0, 'only_y_channel': True}}, 'learning_rate': 1e-06, 'grad_max_norm': 0.2, 'frame_grad_max_norm': 1.0, 'loss_lambdas': [1, 768], 'loss_type': 'total_rdc_psnr', 'bpp_loss_weight': 1.0, 'clear_grad_for_y_q': True, 'cascade': True, 'random_rate': True, 'transfer_weights': 'none', 'distortion_weights': [0.52, 1.33, 0.83], 'step_metric_frequency': 5, 'i_frame_dropout': 0.5, 'schedule': [], 'compile_model': False, 'compile_loss': False}, 'benchmark_test': {}, 'config': 'C:\\Users\\deskESB036-4\\mlvc\\code\\video\\configs\\train_video-mlvc.yaml', 'data_mount': 'C:\\Users\\deskESB036-4\\mlvc', 'checkpoints_mount': 'C:\\Users\\deskESB036-4\\mlvc\\job-outputs', 'aux_mounts': {}, 'seed': 700016, 'mode': 'train', 'distributed_backend': None, 'distributed_timeout_minutes': None, 'reraise_exceptions': False, 'save_dir': 'checkpoints/r2_b1_f24'}
+2026-11-30 18:45:23,181 P11512 I: Setting torch.backends.cudnn.benchmark = True
+2026-11-30 18:45:23,182 P11512 I: Setting torch._logging.set_logs from torch.logs='recompiles'
+2026-11-30 18:45:23,183 P11512 I: Setting random seed to 700016
+2026-11-30 18:45:23,471 P11512 I: train state loaded at epoch 13 from C:/Users/deskESB036-4/mlvc/job-outputs/checkpoints/r2_b1_f24\model_epo13.ckpt, C:/Users/deskESB036-4/mlvc/job-outputs/checkpoints/r2_b1_f24\optimizer_epo13.ckpt
+2026-11-30 18:45:23,633 P11512 I: Module Name: decoder.up.conv.0, Total Parameters: 1180672
+2026-11-30 18:45:23,633 P11512 I: Module Name: y_prior_fusion.conv.0.ffn.0, Total Parameters: 591360
+2026-11-30 18:45:23,633 P11512 I: Module Name: y_prior_fusion.conv.1.ffn.0, Total Parameters: 591360
+2026-11-30 18:45:23,633 P11512 I: Module Name: y_prior_fusion.conv.2.ffn.0, Total Parameters: 591360
+2026-11-30 18:45:23,633 P11512 I: Module Name: y_prior_fusion.conv.0.ffn.2, Total Parameters: 295296
+2026-11-30 18:45:23,633 P11512 I: Module Name: y_prior_fusion.conv.1.ffn.2, Total Parameters: 295296
+2026-11-30 18:45:23,633 P11512 I: Module Name: y_prior_fusion.conv.2.ffn.2, Total Parameters: 295296
+2026-11-30 18:45:23,633 P11512 I: Module Name: encoder.down, Total Parameters: 295040
+2026-11-30 18:45:23,633 P11512 I: Module Name: feature_extractor.conv1.0.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,633 P11512 I: Module Name: feature_extractor.conv1.1.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,633 P11512 I: Module Name: feature_extractor.conv2.0.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,633 P11512 I: Module Name: feature_extractor.conv2.1.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,633 P11512 I: Module Name: feature_extractor.conv2.2.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,633 P11512 I: Module Name: feature_extractor.conv2.3.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,633 P11512 I: Module Name: encoder.conv2.0.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: encoder.conv2.1.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: encoder.conv3.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: temporal_prior_encoder.conv.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_spatial_prior.conv.0.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_spatial_prior.conv.1.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: decoder.conv1.0.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: decoder.conv1.1.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: decoder.conv1.2.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: recon_generation_net.conv.0.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: recon_generation_net.conv.1.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: recon_generation_net.conv.2.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: recon_generation_net.conv.3.ffn.0, Total Parameters: 263168
+2026-11-30 18:45:23,634 P11512 I: Module Name: temporal_prior_encoder.down, Total Parameters: 262400
+2026-11-30 18:45:23,634 P11512 I: Module Name: feature_adaptor_i.conv.ffn.0, Total Parameters: 262144
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_prior_fusion.conv.0.dc.0, Total Parameters: 147840
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_prior_fusion.conv.0.dc.3, Total Parameters: 147840
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_prior_fusion.conv.1.dc.0, Total Parameters: 147840
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_prior_fusion.conv.1.dc.3, Total Parameters: 147840
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_prior_fusion.conv.2.dc.0, Total Parameters: 147840
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_prior_fusion.conv.2.dc.3, Total Parameters: 147840
+2026-11-30 18:45:23,634 P11512 I: Module Name: feature_extractor.conv1.0.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: feature_extractor.conv1.1.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: feature_extractor.conv2.0.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: feature_extractor.conv2.1.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: feature_extractor.conv2.2.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: feature_extractor.conv2.3.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: encoder.conv2.0.adaptor, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: encoder.conv2.0.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: encoder.conv2.1.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: encoder.conv3.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: temporal_prior_encoder.conv.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_spatial_prior.conv.0.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,634 P11512 I: Module Name: y_spatial_prior.conv.1.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: decoder.conv1.0.adaptor, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: decoder.conv1.0.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: decoder.conv1.1.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: decoder.conv1.2.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: recon_generation_net.conv.0.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: recon_generation_net.conv.1.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: recon_generation_net.conv.2.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: recon_generation_net.conv.3.ffn.2, Total Parameters: 131328
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_adaptor_i.conv.ffn.2, Total Parameters: 131072
+2026-11-30 18:45:23,635 P11512 I: Module Name: decoder.conv2, Total Parameters: 98688
+2026-11-30 18:45:23,635 P11512 I: Module Name: y_prior_fusion.conv.3, Total Parameters: 98560
+2026-11-30 18:45:23,635 P11512 I: Module Name: y_spatial_prior.conv.0.adaptor, Total Parameters: 98560
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_encoder.conv.0.ffn.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_encoder.conv.1.conv.ffn.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_encoder.conv.2.conv.ffn.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_encoder.conv.3.conv.ffn.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_decoder.conv.0.up.conv.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_decoder.conv.0.conv.ffn.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_decoder.conv.1.up.conv.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_decoder.conv.1.conv.ffn.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_decoder.conv.2.up.conv.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_decoder.conv.2.conv.ffn.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: hyper_decoder.conv.3.ffn.0, Total Parameters: 66048
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv1.0.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv1.0.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv1.1.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv1.1.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv2.0.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv2.0.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv2.1.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv2.1.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv2.2.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv2.2.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv2.3.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,635 P11512 I: Module Name: feature_extractor.conv2.3.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: encoder.conv2.0.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: encoder.conv2.0.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: encoder.conv2.1.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: encoder.conv2.1.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: encoder.conv3.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: encoder.conv3.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: temporal_prior_encoder.conv.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: temporal_prior_encoder.conv.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: y_spatial_prior.conv.0.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: y_spatial_prior.conv.0.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: y_spatial_prior.conv.1.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: y_spatial_prior.conv.1.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: decoder.conv1.0.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: decoder.conv1.0.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: decoder.conv1.1.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: decoder.conv1.1.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: decoder.conv1.2.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: decoder.conv1.2.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.conv.0.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.conv.0.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.conv.1.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.conv.1.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.conv.2.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.conv.2.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.conv.3.dc.0, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.conv.3.dc.3, Total Parameters: 65792
+2026-11-30 18:45:23,636 P11512 I: Module Name: hyper_encoder.conv.1.down, Total Parameters: 65664
+2026-11-30 18:45:23,636 P11512 I: Module Name: hyper_encoder.conv.2.down, Total Parameters: 65664
+2026-11-30 18:45:23,636 P11512 I: Module Name: hyper_encoder.conv.3.down, Total Parameters: 65664
+2026-11-30 18:45:23,636 P11512 I: Module Name: feature_adaptor_i.conv.dc.0, Total Parameters: 65536
+2026-11-30 18:45:23,636 P11512 I: Module Name: feature_adaptor_i.conv.dc.3, Total Parameters: 65536
+2026-11-30 18:45:23,636 P11512 I: Module Name: , Total Parameters: 64512
+2026-11-30 18:45:23,636 P11512 I: Module Name: encoder.conv1, Total Parameters: 49408
+2026-11-30 18:45:23,636 P11512 I: Module Name: recon_generation_net.head, Total Parameters: 49344
+2026-11-30 18:45:23,636 P11512 I: Module Name: feature_adaptor_i.conv.adaptor, Total Parameters: 49152
+2026-11-30 18:45:23,636 P11512 I: Module Name: feature_extractor.conv1.0.adaptor, Total Parameters: 33024
+2026-11-30 18:45:23,637 P11512 I: Module Name: recon_generation_net.conv.0.adaptor, Total Parameters: 33024
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.0.ffn.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.1.conv.ffn.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.2.conv.ffn.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.3.conv.ffn.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.0.conv.ffn.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.1.conv.ffn.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.2.conv.ffn.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.3.ffn.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: y_spatial_prior.conv.2, Total Parameters: 32896
+2026-11-30 18:45:23,637 P11512 I: Module Name: bit_estimator_z.f1, Total Parameters: 27648
+2026-11-30 18:45:23,637 P11512 I: Module Name: bit_estimator_z.f2, Total Parameters: 27648
+2026-11-30 18:45:23,637 P11512 I: Module Name: bit_estimator_z.f3, Total Parameters: 27648
+2026-11-30 18:45:23,637 P11512 I: Module Name: bit_estimator_z.f4, Total Parameters: 18432
+2026-11-30 18:45:23,637 P11512 I: Module Name: feature_adaptor_p.conv, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.0.dc.0, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.0.dc.3, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.1.conv.dc.0, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.1.conv.dc.3, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.2.conv.dc.0, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.2.conv.dc.3, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.3.conv.dc.0, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_encoder.conv.3.conv.dc.3, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.0.conv.dc.0, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.0.conv.dc.3, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.1.conv.dc.0, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.1.conv.dc.3, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.2.conv.dc.0, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.2.conv.dc.3, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.3.dc.0, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: hyper_decoder.conv.3.dc.3, Total Parameters: 16512
+2026-11-30 18:45:23,637 P11512 I: Module Name: y_prior_fusion.conv.0.dc.2, Total Parameters: 3840
+2026-11-30 18:45:23,637 P11512 I: Module Name: y_prior_fusion.conv.1.dc.2, Total Parameters: 3840
+2026-11-30 18:45:23,637 P11512 I: Module Name: y_prior_fusion.conv.2.dc.2, Total Parameters: 3840
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv1.0.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv1.1.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv2.0.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv2.1.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv2.2.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv2.3.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: encoder.conv2.0.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: encoder.conv2.1.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: encoder.conv3.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: temporal_prior_encoder.conv.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: y_spatial_prior.conv.0.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: y_spatial_prior.conv.1.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: decoder.conv1.0.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: decoder.conv1.1.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: decoder.conv1.2.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: recon_generation_net.conv.0.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: recon_generation_net.conv.1.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: recon_generation_net.conv.2.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: recon_generation_net.conv.3.dc.2, Total Parameters: 2560
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_adaptor_i.conv.dc.2, Total Parameters: 2304
+2026-11-30 18:45:23,638 P11512 I: Module Name: hyper_encoder.conv.0.dc.2, Total Parameters: 1280
+2026-11-30 18:45:23,638 P11512 I: Module Name: hyper_encoder.conv.1.conv.dc.2, Total Parameters: 1280
+2026-11-30 18:45:23,638 P11512 I: Module Name: hyper_encoder.conv.2.conv.dc.2, Total Parameters: 1280
+2026-11-30 18:45:23,638 P11512 I: Module Name: hyper_encoder.conv.3.conv.dc.2, Total Parameters: 1280
+2026-11-30 18:45:23,638 P11512 I: Module Name: hyper_decoder.conv.0.conv.dc.2, Total Parameters: 1280
+2026-11-30 18:45:23,638 P11512 I: Module Name: hyper_decoder.conv.1.conv.dc.2, Total Parameters: 1280
+2026-11-30 18:45:23,638 P11512 I: Module Name: hyper_decoder.conv.2.conv.dc.2, Total Parameters: 1280
+2026-11-30 18:45:23,638 P11512 I: Module Name: hyper_decoder.conv.3.dc.2, Total Parameters: 1280
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_adaptor_i.conv, Total Parameters: 2
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv1.0, Total Parameters: 2
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv1.1, Total Parameters: 2
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv2.0, Total Parameters: 2
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv2.1, Total Parameters: 2
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv2.2, Total Parameters: 2
+2026-11-30 18:45:23,638 P11512 I: Module Name: feature_extractor.conv2.3, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: encoder.conv2.0, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: encoder.conv2.1, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: encoder.conv3, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: hyper_encoder.conv.0, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: hyper_encoder.conv.1.conv, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: hyper_encoder.conv.2.conv, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: hyper_encoder.conv.3.conv, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: hyper_decoder.conv.0.conv, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: hyper_decoder.conv.1.conv, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: hyper_decoder.conv.2.conv, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: hyper_decoder.conv.3, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: temporal_prior_encoder.conv, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: y_prior_fusion.conv.0, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: y_prior_fusion.conv.1, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: y_prior_fusion.conv.2, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: y_spatial_prior.conv.0, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: y_spatial_prior.conv.1, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: decoder.conv1.0, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: decoder.conv1.1, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: decoder.conv1.2, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: recon_generation_net.conv.0, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: recon_generation_net.conv.1, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: recon_generation_net.conv.2, Total Parameters: 2
+2026-11-30 18:45:23,639 P11512 I: Module Name: recon_generation_net.conv.3, Total Parameters: 2
+2026-11-30 18:45:23,640 P11512 I: Total parameters: 18316286
+2026-11-30 18:45:23,655 P11512 I: cuda: is_available() = True, device_count = 1
+2026-11-30 18:45:23,866 P11512 I: created train dataloader with batch_size = 1, n_workers = 4
+uv.exe : 2026-11-30 18:45:26,244 P11512 W: Unable to get AzureML/MLflow run context, not reporting metrics to AzureML
+At C:\Users\deskESB036-4\Downloads\lab3_recipe2.ps1:56 char:16
++ function Uvr { & uv run --no-sync @args }
++                ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-11-30 18:4...rics to AzureML:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-11-30 18:45:26,249 P11512 I: Starting epoch with lambdas: 1-768. controller_active=False, control_at_step=False 
+2026-11-30 18:45:26,600 P11512 I: loading image model from: C:/Users/deskESB036-4/mlvc/job-outputs/pretrained/DMCI-6.0.pth.tar
+2026-11-30 18:48:08,830 P11512 I: Epoch 14: [100/1000 (10%)] time: 165.0s,	loss: 0.162 (0.088/0.281) |	bpp_y: 0.120 (0.083/0.175) |	bpp_z: 0.00371 (0.00170/0.00604) |	mse: 0.00107 (0.00201/0.00038) |	psnr: 31.2 (27.7/34.8) |	lr: 0.000001
+2026-11-30 18:50:25,046 P11512 I: Epoch 14: [200/1000 (20%)] time: 136.2s,	loss: 0.142 (0.093/0.258) |	bpp_y: 0.111 (0.086/0.165) |	bpp_z: 0.00349 (0.00199/0.00578) |	mse: 0.00159 (0.00315/0.00034) |	psnr: 30.0 (25.8/35.3) |	lr: 0.000001
+2026-11-30 18:52:41,436 P11512 I: Epoch 14: [300/1000 (30%)] time: 136.4s,	loss: 0.157 (0.092/0.242) |	bpp_y: 0.116 (0.085/0.152) |	bpp_z: 0.00376 (0.00205/0.00524) |	mse: 0.00137 (0.00298/0.00035) |	psnr: 30.7 (25.9/35.4) |	lr: 0.000001
+2026-11-30 18:54:57,054 P11512 I: Epoch 14: [400/1000 (40%)] time: 135.6s,	loss: 0.176 (0.091/0.325) |	bpp_y: 0.119 (0.084/0.172) |	bpp_z: 0.00365 (0.00186/0.00559) |	mse: 0.00135 (0.00280/0.00045) |	psnr: 30.8 (26.1/34.9) |	lr: 0.000001
+2026-11-30 18:57:12,267 P11512 I: Epoch 14: [500/1000 (50%)] time: 135.2s,	loss: 0.159 (0.089/0.265) |	bpp_y: 0.118 (0.083/0.166) |	bpp_z: 0.00380 (0.00178/0.00575) |	mse: 0.00110 (0.00223/0.00038) |	psnr: 31.4 (27.7/34.9) |	lr: 0.000001
+2026-11-30 18:59:27,970 P11512 I: Epoch 14: [600/1000 (60%)] time: 135.7s,	loss: 0.170 (0.090/0.264) |	bpp_y: 0.123 (0.083/0.163) |	bpp_z: 0.00396 (0.00191/0.00566) |	mse: 0.00121 (0.00277/0.00034) |	psnr: 31.3 (26.4/35.4) |	lr: 0.000001
+2026-11-30 19:01:44,793 P11512 I: Epoch 14: [700/1000 (70%)] time: 136.8s,	loss: 0.160 (0.090/0.250) |	bpp_y: 0.116 (0.084/0.153) |	bpp_z: 0.00362 (0.00189/0.00497) |	mse: 0.00104 (0.00260/0.00035) |	psnr: 31.8 (26.3/35.4) |	lr: 0.000001
+2026-11-30 19:04:01,525 P11512 I: Epoch 14: [800/1000 (80%)] time: 136.7s,	loss: 0.171 (0.091/0.312) |	bpp_y: 0.121 (0.085/0.178) |	bpp_z: 0.00370 (0.00195/0.00577) |	mse: 0.00148 (0.00346/0.00046) |	psnr: 30.6 (25.5/34.0) |	lr: 0.000001
+2026-11-30 19:06:17,704 P11512 I: Epoch 14: [900/1000 (90%)] time: 136.2s,	loss: 0.165 (0.091/0.285) |	bpp_y: 0.118 (0.084/0.166) |	bpp_z: 0.00366 (0.00188/0.00540) |	mse: 0.00129 (0.00271/0.00042) |	psnr: 30.7 (26.6/34.5) |	lr: 0.000001
+2026-11-30 19:08:30,019 P11512 I: Epoch 14: [1000/1000 (100%)] time: 132.3s,	loss: 0.161 (0.091/0.275) |	bpp_y: 0.118 (0.085/0.164) |	bpp_z: 0.00376 (0.00185/0.00527) |	mse: 0.00119 (0.00297/0.00038) |	psnr: 31.1 (25.7/35.0) |	lr: 0.000001
+2026-11-30 19:08:30,272 P11512 I: checkpoint at epoch 14 saved in 0.3s
+2026-11-30 19:08:30,274 P11512 I: Starting epoch with lambdas: 1-768. controller_active=False, control_at_step=False 
+2026-11-30 19:10:52,357 P11512 I: Epoch 15: [100/1000 (10%)] time: 142.1s,	loss: 0.166 (0.088/0.259) |	bpp_y: 0.121 (0.083/0.161) |	bpp_z: 0.00374 (0.00164/0.00536) |	mse: 0.00115 (0.00282/0.00036) |	psnr: 31.5 (26.4/35.2) |	lr: 0.000001
+2026-11-30 19:13:07,628 P11512 I: Epoch 15: [200/1000 (20%)] time: 135.3s,	loss: 0.162 (0.090/0.279) |	bpp_y: 0.117 (0.084/0.164) |	bpp_z: 0.00366 (0.00180/0.00565) |	mse: 0.00134 (0.00258/0.00037) |	psnr: 30.7 (26.4/35.0) |	lr: 0.000001
+2026-11-30 19:15:23,688 P11512 I: Epoch 15: [300/1000 (30%)] time: 136.1s,	loss: 0.160 (0.091/0.257) |	bpp_y: 0.118 (0.084/0.159) |	bpp_z: 0.00370 (0.00184/0.00535) |	mse: 0.00128 (0.00272/0.00040) |	psnr: 30.5 (26.1/34.4) |	lr: 0.000001
+2026-11-30 19:17:40,043 P11512 I: Epoch 15: [400/1000 (40%)] time: 136.4s,	loss: 0.164 (0.093/0.285) |	bpp_y: 0.119 (0.086/0.170) |	bpp_z: 0.00378 (0.00196/0.00591) |	mse: 0.00126 (0.00309/0.00035) |	psnr: 31.0 (25.7/35.0) |	lr: 0.000001
+2026-11-30 19:19:56,432 P11512 I: Epoch 15: [500/1000 (50%)] time: 136.4s,	loss: 0.144 (0.090/0.222) |	bpp_y: 0.111 (0.083/0.144) |	bpp_z: 0.00346 (0.00178/0.00522) |	mse: 0.00153 (0.00344/0.00030) |	psnr: 30.6 (25.6/36.0) |	lr: 0.000001
+2026-11-30 19:22:12,992 P11512 I: Epoch 15: [600/1000 (60%)] time: 136.6s,	loss: 0.151 (0.092/0.259) |	bpp_y: 0.114 (0.085/0.161) |	bpp_z: 0.00365 (0.00195/0.00561) |	mse: 0.00141 (0.00321/0.00032) |	psnr: 30.7 (25.5/35.8) |	lr: 0.000001
+2026-11-30 19:24:29,583 P11512 I: Epoch 15: [700/1000 (70%)] time: 136.6s,	loss: 0.171 (0.091/0.271) |	bpp_y: 0.122 (0.084/0.166) |	bpp_z: 0.00397 (0.00191/0.00577) |	mse: 0.00114 (0.00277/0.00034) |	psnr: 31.5 (26.1/35.3) |	lr: 0.000001
+2026-11-30 19:26:45,027 P11512 I: Epoch 15: [800/1000 (80%)] time: 135.4s,	loss: 0.168 (0.094/0.272) |	bpp_y: 0.119 (0.086/0.160) |	bpp_z: 0.00371 (0.00199/0.00521) |	mse: 0.00124 (0.00324/0.00034) |	psnr: 31.2 (25.7/35.3) |	lr: 0.000001
+2026-11-30 19:29:01,427 P11512 I: Epoch 15: [900/1000 (90%)] time: 136.4s,	loss: 0.183 (0.091/0.307) |	bpp_y: 0.127 (0.084/0.176) |	bpp_z: 0.00406 (0.00181/0.00602) |	mse: 0.00129 (0.00298/0.00039) |	psnr: 31.1 (26.3/34.6) |	lr: 0.000001
+2026-11-30 19:31:13,761 P11512 I: Epoch 15: [1000/1000 (100%)] time: 132.3s,	loss: 0.153 (0.089/0.274) |	bpp_y: 0.113 (0.083/0.164) |	bpp_z: 0.00344 (0.00174/0.00536) |	mse: 0.00140 (0.00282/0.00045) |	psnr: 30.7 (26.4/34.7) |	lr: 0.000001
+2026-11-30 19:31:14,014 P11512 I: checkpoint at epoch 15 saved in 0.3s
