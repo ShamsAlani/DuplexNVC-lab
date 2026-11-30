@@ -1,4 +1,4 @@
-Mon Nov 30 10:17:02 2026       
+Mon Nov 30 11:49:18 2026       
 +-----------------------------------------------------------------------------------------+
 | NVIDIA-SMI 560.94                 Driver Version: 560.94         CUDA Version: 12.6     |
 |-----------------------------------------+------------------------+----------------------+
@@ -17,12 +17,12 @@ Mon Nov 30 10:17:02 2026
 |        ID   ID                                                               Usage      |
 |=========================================================================================|
 |    0   N/A  N/A     10300    C+G   ...5n1h2txyewy\ShellExperienceHost.exe      N/A      |
-|    0   N/A  N/A     10464    C+G   ...\Copilot\Application\copilotapp.exe      N/A      |
 |    0   N/A  N/A     12196    C+G   ...on\157.0.4341.60\msedgewebview2.exe      N/A      |
 |    0   N/A  N/A     12380    C+G   ...crosoft\Edge\Application\msedge.exe      N/A      |
 |    0   N/A  N/A     12876    C+G   ....Search_cw5n1h2txyewy\SearchApp.exe      N/A      |
 |    0   N/A  N/A     17308    C+G   ...crosoft\Edge\Application\msedge.exe      N/A      |
 |    0   N/A  N/A     18536    C+G   C:\Windows\explorer.exe                     N/A      |
+|    0   N/A  N/A     19504    C+G   ...\Copilot\Application\copilotapp.exe      N/A      |
 |    0   N/A  N/A     19928    C+G   ....Search_cw5n1h2txyewy\SearchApp.exe      N/A      |
 |    0   N/A  N/A     22576    C+G   ...CBS_cw5n1h2txyewy\TextInputHost.exe      N/A      |
 +-----------------------------------------------------------------------------------------+
