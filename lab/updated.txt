@@ -1,1 +1,1 @@
-11/30/2026 11:49:18 | R2 24f control+b1 at epoch 6 | free GB: 200
+11/30/2026 13:21:50 | R2 24f control+b1 at epoch 8 | free GB: 200
