@@ -763,3 +763,4 @@ R2 32f control+b1 at epoch 14  11/30/2026 01:00:04
 R2 32f control+b1 at epoch 16  11/30/2026 03:03:17
 R2 32f control+b1 at epoch 18  11/30/2026 05:06:26
 R2 32f control+b1 at epoch 20  11/30/2026 07:09:35
+upload r2_control_f32,r2_b1_f32: done: https://github.com/ShamsAlani/DuplexNVC-lab/releases/tag/models-20261130-0710
