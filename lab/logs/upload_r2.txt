@@ -1,15 +1,15 @@
-release models-20261130-0710 created
-uploaded r2_control_f32_epo1.ckpt
-uploaded r2_control_f32_epo3.ckpt
-uploaded r2_control_f32_epo5.ckpt
-uploaded r2_control_f32_epo9.ckpt
-uploaded r2_control_f32_epo13.ckpt
-uploaded r2_control_f32_epo19.ckpt
-uploaded r2_b1_f32_epo1.ckpt
-uploaded r2_b1_f32_epo3.ckpt
-uploaded r2_b1_f32_epo5.ckpt
-uploaded r2_b1_f32_epo9.ckpt
-uploaded r2_b1_f32_epo13.ckpt
-uploaded r2_b1_f32_epo19.ckpt
+release models-20261130-2238 created
+uploaded r2_control_f24_epo1.ckpt
+uploaded r2_control_f24_epo3.ckpt
+uploaded r2_control_f24_epo5.ckpt
+uploaded r2_control_f24_epo9.ckpt
+uploaded r2_control_f24_epo13.ckpt
+uploaded r2_control_f24_epo19.ckpt
+uploaded r2_b1_f24_epo1.ckpt
+uploaded r2_b1_f24_epo3.ckpt
+uploaded r2_b1_f24_epo5.ckpt
+uploaded r2_b1_f24_epo9.ckpt
+uploaded r2_b1_f24_epo13.ckpt
+uploaded r2_b1_f24_epo19.ckpt
 uploaded logs_full.zip
-done: https://github.com/ShamsAlani/DuplexNVC-lab/releases/tag/models-20261130-0710
+done: https://github.com/ShamsAlani/DuplexNVC-lab/releases/tag/models-20261130-2238
