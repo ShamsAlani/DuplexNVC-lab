@@ -61,3 +61,5 @@ r2_control_f24 e10 PSNR-Y 36.88 dB (-1.43 vs released), 187 kbps (+51 %), growth
 r2_b1_f24 e10   PSNR-Y 36.97 dB (-1.35 vs released), 131 kbps (+6 %), growth 0.71 (released 0.64), max|mem| 1.0  stable
 r2_control_f24 e12 PSNR-Y 36.90 dB (-1.41 vs released), 185 kbps (+50 %), growth 1.84 (released 0.64), max|mem| 7.1  UNSTABLE
 r2_b1_f24 e12   PSNR-Y 37.11 dB (-1.21 vs released), 132 kbps (+7 %), growth 0.71 (released 0.64), max|mem| 1.0  stable
+r2_control_f24 e14 PSNR-Y 36.87 dB (-1.44 vs released), 185 kbps (+49 %), growth 1.89 (released 0.64), max|mem| 6.9  UNSTABLE
+r2_b1_f24 e14   PSNR-Y 37.03 dB (-1.29 vs released), 129 kbps (+4 %), growth 0.70 (released 0.64), max|mem| 1.0  stable
