@@ -780,3 +780,4 @@ RECIPE 2 DONE 11/30/2026 22:41:22
 final tests start 12/02/2026 15:54:52
 final test r2_control_lr0 (lr 0.) done  12/02/2026 16:26:16
 final test r2_control_lr5e7 (lr 5.e-7) done  12/02/2026 16:58:06
+FINAL TESTS DONE 12/02/2026 16:59:10
