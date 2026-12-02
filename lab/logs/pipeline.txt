@@ -779,3 +779,4 @@ upload r2_control_f24,r2_b1_f24: done: https://github.com/ShamsAlani/DuplexNVC-l
 RECIPE 2 DONE 11/30/2026 22:41:22
 final tests start 12/02/2026 15:54:52
 final test r2_control_lr0 (lr 0.) done  12/02/2026 16:26:16
+final test r2_control_lr5e7 (lr 5.e-7) done  12/02/2026 16:58:06
