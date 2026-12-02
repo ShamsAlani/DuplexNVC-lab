@@ -1,1 +1,1 @@
-12/02/2026 15:54:53 | final tests started | free GB: 194
+12/02/2026 16:26:17 | final test r2_control_lr0 | free GB: 193
